@@ -1,6 +1,6 @@
 # Tobi Onabanjo
 # About Me
-- Interested in Backend Engineering, Infrastructure, and Application Security
+- Interested in Backend Engineering, Infrastructure, Security & AI
 - Passionate about building and safely deploying scalable systems that work correctly and hold up under real security scrutiny
 - Exploring containerization, concurrent systems, and static analysis tooling through hands-on projects
 - Currently learning more about Abstract Syntax Trees, threat modeling, and cloud deployment (Docker, Kubernetes)
