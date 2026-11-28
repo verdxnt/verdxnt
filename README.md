@@ -1,69 +1,47 @@
-# Tobi Onabanjo
-# About Me
-- Interested in Backend Engineering, Infrastructure, Security & AI
-- Passionate about building and safely deploying scalable systems that work correctly and hold up under real security scrutiny
-- Exploring containerization, concurrent systems, and static analysis tooling through hands-on projects
-- Currently learning more about Abstract Syntax Trees, threat modeling, and cloud deployment (Docker, Kubernetes)
+# Hi, I'm Tobi 👋
 
-[LinkedIn](https://linkedin.com/in/tonabanjo) · [tonabanjo@colgate.edu](mailto:tonabanjo@colgate.edu)
+CS junior at Colgate University (May 2028). I'm aiming at **application security and security tooling**, with solid software engineering underneath. I build things, then try to break them and fix them.
+
+[LinkedIn](https://linkedin.com/in/tobi-onabanjo) · [tonabanjo@colgate.edu](mailto:tonabanjo@colgate.edu)
 
 ---
 
-## Projects
+## What I'm working on
 
-**DLMC Video Downloader** *(completed)*— Replaced a single-machine desktop script with a multi-user Flask web service for Colgate ITS. Built concurrent background jobs with threading and subprocess management, UUID-scoped folders to prevent filename collisions, live progress polling, and optional email notifications via Gmail API. Before deployment steps, I audited my own code and wrote a full threat model. [Read the threat model →](https://github.com/verdxnt/media-downloader-threat-model) *(Private institutional repo)*
+### [SAST Tool](https://github.com/verdxnt/sast-tool): a taint analyzer for Python/Flask
+Finds vulnerabilities by tracing user input (source) to dangerous calls (sink) using Python's `ast` module.
 
-**Remote 3D Print Submission System** *(in progress)* — 
-Replacing USB print flow across 5 lab printers with a remote submission system and slicing instructions plan.
+- **Done:** hand-traced 4 source-to-sink chains in we45's vulnerable Flask app (SQL injection, unsafe YAML load, 2 template injections) as an answer key.
+- **Done:** ran Bandit and Semgrep on the first 3 chains as baselines. Bandit found 1, Semgrep found 3 (one app, default rules).
+- **Done:** route discovery with unit tests against vulnerable/safe code pairs.
+- **Next:** source-to-sink propagation, then measure it against the answer key.
 
-*What I've done so far*:
-- Flashed Rinkhals firmware after stock firmware couldn't be driven over serial to my test printer
-- Built a Flask upload endpoint with path-traversal prevention, file-type validation, and identity format checks.
-- Aggregates all 5 printers into a single status endpoint. *(Private institutional repo)* 
+### [PortSwigger AppSec Lab](https://github.com/verdxnt/portswigger-appsec-lab)
+My evidence of learning web vulnerabilities. For each class I write a tiny Flask route with the bug, an exploit test that fails on it, and the fix. Classes get added as I finish them, starting with SQL injection, access control, and path traversal. I finished PortSwigger's Server-side Apprentice path (52 items, 15 labs) and am now going deeper on each topic.
 
-*Threat Model write-up coming as soon as I near completion*
+### [we45 source-to-sink tracing](https://github.com/verdxnt/flask-source-to-sink)
+Practice repo for the hand-tracing above, including a patch for one of the template injections. It's separate from the SAST tool and feeds it test cases.
 
+### InTrack *(in progress)*
+A Gmail-connected tool that groups related emails into one thread and tracks how things develop, starting with internship applications. The hard part is making an LLM connect the right emails to the right thread.
 
-**SAST Security Tool** *(in progress)* — Static analysis tool that detects vulnerable patterns in Python codebases: hardcoded secrets, dangerous function calls, missing input sanitization. Motivated directly by findings in my own threat model work. This project is a challenge i want to take on to imporve my security knowledge or fundamentals
+---
 
-***InTrack** *(in progress)* — I'm building InTrack (previously CareerTrack) as my venture for Colgate's Thought Into Action program, an entrepreneurship program that helps students turn ideas into functional businesses, nonprofits, and community projects.
+## Other projects
 
-InTrack automatically tracks incoming emails on a given subject, groups them into a family of linked or chained related emails, and updates their status over time, so you end up with a full history of how something developed without ever having to record anything manually.
-
-I'm testing it on internship applications first, since that's a category I know well and can validate against. **But the actual problem is much broader. Almost every workflow has correspondence that someone is currently tracking by hand: meetings, team collaborations, vendor relationships, promotional campaigns, newsletters, customer follow-ups, agreements, transactions, scholarships, higher-ed applications. Anything that unfolds across multiple emails over time and currently lives in someone's head or a spreadsheet**.
-
-The application uses an LLM at its core, and the hardest problem I've hit is entity resolution and reliability, making sure the model connects the right emails to the right related family.
-
-**What I've done so far:**
-- Narrowed testing to internship applications I've done in the past
-- Connected the InTrack extension to Gmail via the Gmail API
-- Built backend logic that identifies application emails using keywords from automated messages ("Thank you for applying to...", "we have received your..."), sender organization, date, and similar signals
-
-**What I'm working on solving:**
-- Moving past hardcoded detection logic, which doesn't scale, toward real entity resolution. The hard case is non-automated mail: a recruiter's personal email, a scheduling message, any real human correspondence that belongs to a thread that started with an automated email
-- A status dashboard that makes the tracked history actually readable at a glance
-
+- **[DLMC Video Downloader](https://github.com/verdxnt/media-downloader-threat-model):** multi-user Flask app for Colgate ITS. I threat-modeled it, found 14 vulnerabilities, and fixed them with regression tests. The code is private; the threat model is public.
+- **[Tabby](https://github.com/verdxnt/Tabby):** bill-splitting app built at Hack Knight (Next.js, Gemini). [Devpost](https://devpost.com/software/tabby-qvt9yp)
+- **DLMC Remote Print System:** Flask submission system for 5 networked 3D printers *(private, in progress)*
 
 ---
 
 ## Skills
-- Languages: Python, Java, JavaScript, HTML/CSS
-- Backend: Flask, Jinja2, REST APIs
-- Tools: Linux/Unix CLI, Git/GitHub, Docker (familiar)
-- Security: PortSwigger Web Security Academy — Path Traversal, Access Control, Authentication, SSRF, OS Command Injection, SQL Injection, File Upload Vulnerabilities; threat modeling writeup
-- Concepts: OAuth 2.0, Concurrency & Threading, Input Validation, HTTP/TCP-IP, Client-Server Architecture
----
+
+**Languages:** Python, JavaScript, TypeScript, Java, HTML/CSS
+**Backend:** Flask, Next.js, Node.js, Jinja2, REST APIs, OAuth2, PostgreSQL
+**Tools:** Linux, Git/GitHub, GitHub Actions, Docker, Burp Suite, Semgrep, Bandit, pytest
+**Security:** threat modeling, secure code review, OWASP Top 10
 
 ## Currently learning
 
-- PortSwigger Web Security Academy. Working through the OWASP Top 10
-- Entity resolution
-- Abstract Syntax Trees (AST) and how they connect to Static Application Security Testing (SAST)
-
-## Goals
-- Make Significant progress on my InTrack progress, pitch the venture, and get it somewhere big.
-- Open source contribution
-- Improve skill sets
-- Gain experience oppurtunities
-
-
+Taint analysis, deeper PortSwigger topics (SQLi, access control, SSRF, auth), and networking fundamentals with Wireshark.
