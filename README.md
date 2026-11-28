@@ -8,7 +8,8 @@ CS junior at Colgate University (May 2028). I'm aiming at **application security
 
 ## What I'm working on
 
-### [SAST Tool](https://github.com/verdxnt/sast-tool): a taint analyzer for Python/Flask
+### [SAST Tool](https://github.com/verdxnt/sast-tool): 
+### A taint analyzer for Python/Flask
 Finds vulnerabilities by tracing user input (source) to dangerous calls (sink) using Python's `ast` module.
 
 - **Done:** hand-traced 4 source-to-sink chains in we45's vulnerable Flask app (SQL injection, unsafe YAML load, 2 template injections) as an answer key.
@@ -38,8 +39,11 @@ A Gmail-connected tool that groups related emails into one thread and tracks how
 ## Skills
 
 **Languages:** Python, JavaScript, TypeScript, Java, HTML/CSS
+
 **Backend:** Flask, Next.js, Node.js, Jinja2, REST APIs, OAuth2, PostgreSQL
+
 **Tools:** Linux, Git/GitHub, GitHub Actions, Docker, Burp Suite, Semgrep, Bandit, pytest
+
 **Security:** threat modeling, secure code review, OWASP Top 10
 
 ## Currently learning
