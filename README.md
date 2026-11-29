@@ -34,6 +34,9 @@ A Gmail-connected tool that groups related emails into one thread and tracks how
 - **[Tabby](https://github.com/verdxnt/Tabby):** bill-splitting app built at Hack Knight (Next.js, Gemini). [Devpost](https://devpost.com/software/tabby-qvt9yp)
 - **DLMC Remote Print System:** Flask submission system for 5 networked 3D printers *(private, in progress)*
 
+--- 
+## Current Open source Contributions:
+None as of now. Soon  tho ;)
 ---
 
 ## Skills
@@ -48,4 +51,4 @@ A Gmail-connected tool that groups related emails into one thread and tracks how
 
 ## Currently learning
 
-Taint analysis, deeper PortSwigger topics (SQLi, access control, SSRF, auth), and networking fundamentals with Wireshark.
+Taint analysis, deeper PortSwigger topics (SQLi, access control, SSRF, auth), OWASP Top 10 for LLM Applications (2025), and networking fundamentals with Wireshark.
